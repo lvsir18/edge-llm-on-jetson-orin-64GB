@@ -1,3 +1,10 @@
+<p align="center">
+  <a href="https://www.tencentcloud.com/act/pro/cps?intl_cps_key=2f4a8cf72cac09dbb3628515d50f836e" target="_blank" rel="sponsored noopener noreferrer">
+    <img src="https://lvsir18.github.io/assets/img/tencent-cloud-promo.svg" width="100%" alt="腾讯云国际站限时特惠：Lighthouse、CVM 云服务器、云数据库低至 $1.68/月起（推广）">
+  </a>
+</p>
+<p align="center"><sub>推广</sub> · <strong><a href="https://www.tencentcloud.com/act/pro/cps?intl_cps_key=2f4a8cf72cac09dbb3628515d50f836e" target="_blank" rel="sponsored noopener noreferrer">腾讯云国际站热门云产品限时特惠，低至 $1.68/月起 →</a></strong></p>
+
 # Jetson AGX Orin 上的大模型本地部署：从 vLLM INT4 到 llama.cpp Q4_K_M 的实测与思考
 
 > 这不是一篇“哪个框架一定更好”的结论帖，而是一份来自 Jetson AGX Orin 本地部署过程中的实验记录。  
